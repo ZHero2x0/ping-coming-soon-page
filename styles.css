@@ -1,0 +1,147 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #FAF9F6;
+    --accent-color: hsl(223, 87%, 63%);
+    --primary-color: hsl(223, 100%, 88%);
+    --secondary-color: hsl(354, 100%, 66%);
+    --Neutral-color: hsl(0, 0%, 59%);
+    --text-color: hsl(209, 33%, 12%);
+}
+
+body {
+    font-family: Libre Franklin;
+    background-color: var(--bg-color);
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    margin: 50px auto 20px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    font-weight: 300;
+    padding-bottom: 25px;
+    color: var(--Neutral-color);
+}
+
+h1 span {
+    font-weight: 700;
+    color: initial;
+    color: var(--text-color);
+}
+
+p {
+    font-size: 20px;
+    padding-bottom: 25px;
+    color: var(--text-color);
+}
+
+#illustration img {
+    max-width: 100%;
+    margin: 50px 0;
+}
+
+#notify-form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+#email-field {
+    width: 30%;
+}
+
+#email {
+    border: 1px solid var(--accent-color);
+    padding: 15px;
+    border-radius: 20px;
+    width: 100%;
+    outline-color: var(--primary-color);
+}
+
+#submit-btn {
+    width: 200px;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#submit-btn:hover {
+    background-color: var(--primary-color);
+}
+
+.error-display {
+    display: block;
+    color: var(--secondary-color);
+    font-size: 12px;
+    margin: 0;
+    padding-top: 5px;
+    padding-left: 15px;
+    font-style: italic;
+    padding-bottom: 0;
+}
+
+.success-display {
+    display: block;
+    color: rgb(3, 216, 3);
+    font-size: 12px;
+    margin: 0;
+    padding-top: 5px;
+    padding-left: 15px;
+    font-style: italic;
+    padding-bottom: 0;
+}
+
+footer p{
+    font-size: 15px;
+}
+
+@media screen and (max-width: 1440px) {
+    .container {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+    
+    #notify-form {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    #submit-btn,
+    #email-field {
+        width: 100%;
+    }
+}

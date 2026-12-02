@@ -72,7 +72,7 @@ p {
 }
 
 #email {
-    border: 1px solid var(--accent-color);
+    border: 1px solid var(--Neutral-color);
     padding: 15px;
     border-radius: 20px;
     width: 100%;
@@ -90,7 +90,7 @@ p {
 }
 
 #submit-btn:hover {
-    background-color: var(--primary-color);
+    background-color: hsl(223, 100%, 71%);
 }
 
 .error-display {
@@ -144,4 +144,35 @@ footer p{
     #email-field {
         width: 100%;
     }
+
+    .icon-box { 
+    font-size: 10px;
+}
+}
+
+.icons {
+    max-width: 100%;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.icon-box { 
+    border: 1px solid var(--Neutral-color);
+    padding: 15px;
+    height: 50%;
+    border-radius: 50%;
+    color: var(--accent-color);
+    font-size: 13px;
+}
+
+.icon-box:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color) !important;
+}
+
+footer p {
+    opacity: 0.5;
 }
